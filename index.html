@@ -1,0 +1,580 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>web programming</title>
+    <link rel="stylesheet" href="./css/style.css">
+   
+</head>
+<body>
+   <!-- <h1>these is Header :1</h1>
+   <h2>these is Header :2</h2>
+  
+   <h3>these is header:3</h3>
+   <p>these is paragraph :1</p>
+   <p>these is paragraph:2</p>
+   <img src="" alt="Dawit">
+   <ol>
+    <ul>coffeee</ul>
+    <ul>tea</ul>
+    <ul>banana</ul>
+   </ol>
+   <a href="">link1</a> <br>
+   <a href="">link2</a> <br>
+   <img src="./" width="100px" height="100px" alt="cv">
+   <h1>E=MC<sup>2</sup></h1>
+  <h2>H<sub>2</sub>O<sub>2</sub></h2>
+ <video src="./"></video>
+ <audio src="./"></audio>
+ <table>
+    <tr>
+        <td>id</td>
+        <td>Fname</td>
+        <td>Lname</td>
+    </tr>
+   <tr>
+     <td>1234</td>
+    <td>dawit</td>
+    <td>tsigie</td>
+   </tr>
+   <tr>
+    <td>4321</td>
+    <td>astr</td>
+    <td>kebede</td>
+   </tr>
+   <tr>
+    <td>6543</td>
+    <td>fgty</td>
+    <td>fghu</td>
+   </tr>
+   <tr>
+    <td>76899</td>
+    <td>louii</td>
+    <td>fggg</td>
+   </tr>
+ </table>
+ <video src="" controls style="width: 200px; height: 100px;">video</video> -->
+<!-- <fieldset id="field">
+  <legend>
+  Feedback Form:<br>
+  </legend>
+  <label id="fname">
+    Fname:
+    <input type="text"  placeholder="fname"  id="fname"> <br>
+  </label>
+<label >
+  Email:
+  <input type="email" id="email"  placeholder="Email"required> <br>
+</label>
+<label>
+Gender:
+
+<label > <input type="radio" id="male" name="gender" checked male > <br></label>
+<label ><input type="radio"  name="gender" female id="female"> <br></label>
+<label for=""><input type="radio"  name="gender" other> <br></label>
+</label>
+<label>
+mobile number:<input type="number" placeholder="mobile number" id="number" required>
+</label> <br>
+
+<label for="">languge:</label>
+<select name="" id="">
+  <option value="langige">Amahric</option> -->
+  <!-- <option value="" selected>English </option>
+  <option value="">Economics</option>
+  <option value="">physics</option>
+</select> <br>
+<textarea name="" id="" style="width: 300px; height: 100px;" required></textarea> <br>
+<label for="">COLLEGE:</label>
+<select name="" id="">
+  <option value="">Collage of enginering</option>
+  <option value="">collage of health</option>
+  <option value="">collage of economics</option> 
+</select> <br>
+
+<button type="button">submit</button>
+<button type="reset">reset</button>
+</fieldset>
+<h1 style="background-color: blue;" id="dawit">hello dawit</h1> -->
+<!-- • <ol type="1"> - Default-Case Numerals.
+• <ol type="I"> - Upper-Case Numerals.
+• <ol type="i"> - Lower-Case Numerals.
+• <ol type="a"> - Lower-Case Letters.
+• <ol type="A"> - Upper-Case Letters. -->
+  <!-- <dl>
+    <h1>Hello</h1>
+      </dl>
+    <dd>
+    <h2>hello abe</h2>
+    </dd>
+     <dt>
+<h1>hello tade</h1>
+<h3>hello kebe</h3>
+      </dt>
+<p>hello dawit   ok now my name is dawit i came from to       
+  dangila </p>
+<p>hello makebel</p> -->
+ 
+
+<!-- <script src="./js/scripts.js">
+// //  <p id="abe">
+// //   let x=8;
+// //   let p=10;
+// </p>
+</script>
+</body>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Forms with Various Input Elements</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding: 20px;
+            background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+            color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        
+        .form-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        
+        @media (max-width: 768px) {
+            .form-container {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        .form-section {
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+        }
+        
+        .form-section h2 {
+            color: #2575fc;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #f0f0f0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .form-section h2 i {
+            color: #6a11cb;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #444;
+        }
+        
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        input[type="date"],
+        input[type="number"],
+        textarea,
+        select {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 16px;
+            transition: all 0.3s;
+        }
+        
+        input:focus,
+        textarea:focus,
+        select:focus {
+            outline: none;
+            border-color: #6a11cb;
+            box-shadow: 0 0 0 3px rgba(106, 17, 203, 0.1);
+        }
+        
+        .checkbox-group,
+        .radio-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 8px;
+        }
+        
+        .checkbox-item,
+        .radio-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        input[type="checkbox"],
+        input[type="radio"] {
+            width: 18px;
+            height: 18px;
+            accent-color: #6a11cb;
+        }
+        
+        .range-value {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 5px;
+            color: #666;
+            font-size: 14px;
+        }
+        
+        .form-footer {
+            grid-column: 1 / -1;
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+        }
+        
+        .submit-btn {
+            background: linear-gradient(to right, #6a11cb, #2575fc);
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            font-size: 18px;
+            font-weight: 600;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 4px 12px rgba(106, 17, 203, 0.2);
+        }
+        
+        .submit-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 15px rgba(106, 17, 203, 0.3);
+        }
+        
+        .submit-btn:active {
+            transform: translateY(0);
+        }
+        
+        .form-output {
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+            margin-top: 20px;
+        }
+        
+        .form-output h2 {
+            color: #2575fc;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+        
+        #output {
+            padding: 15px;
+            background-color: #f9f9f9;
+            border-radius: 6px;
+            min-height: 100px;
+            white-space: pre-wrap;
+            font-family: monospace;
+        }
+        
+        .required {
+            color: #e74c3c;
+        }
+        
+        .hint {
+            font-size: 13px;
+            color: #777;
+            margin-top: 5px;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+            color: #666;
+            font-size: 0.9rem;
+        }
+        
+        footer a {
+            color: #6a11cb;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>HTML Forms with Various Input Elements</h1>
+            <p>This form demonstrates different types of HTML input elements</p>
+        </header>
+        
+        <form id="mainForm" class="form-container">
+            <!-- Left Column -->
+            <div class="form-section">
+                <h2><i class="fas fa-user"></i> Personal Information</h2>
+                
+                <div class="form-group">
+                    <label for="fullName">Full Name <span class="required">*</span></label>
+                    <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address <span class="required">*</span></label>
+                    <input type="email" id="email" name="email" placeholder="example@domain.com" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Password <span class="required">*</span></label>
+                    <input type="password" id="password" name="password" placeholder="Create a strong password" required>
+                    <div class="hint">Use at least 8 characters with a mix of letters, numbers, and symbols</div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="birthDate">Date of Birth</label>
+                    <input type="date" id="birthDate" name="birthDate">
+                </div>
+                
+                <div class="form-group">
+                    <label for="age">Age</label>
+                    <input type="number" id="age" name="age" min="1" max="120" placeholder="Your age">
+                </div>
+            </div>
+            
+            <!-- Right Column -->
+            <div class="form-section">
+                <h2><i class="fas fa-cog"></i> Preferences & Selections</h2>
+                
+                <div class="form-group">
+                    <label>Subscription Type</label>
+                    <div class="radio-group">
+                        <div class="radio-item">
+                            <input type="radio" id="free" name="subscription" value="free" checked>
+                            <label for="free">Free</label>
+                        </div>
+                        <div class="radio-item">
+                            <input type="radio" id="premium" name="subscription" value="premium">
+                            <label for="premium">Premium</label>
+                        </div>
+                        <div class="radio-item">
+                            <input type="radio" id="enterprise" name="subscription" value="enterprise">
+                            <label for="enterprise">Enterprise</label>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label>Interests (Check all that apply)</label>
+                    <div class="checkbox-group">
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="tech" name="interests" value="tech">
+                            <label for="tech">Technology</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="design" name="interests" value="design">
+                            <label for="design">Design</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="business" name="interests" value="business">
+                            <label for="business">Business</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="art" name="interests" value="art">
+                            <label for="art">Art</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="science" name="interests" value="science">
+                            <label for="science">Science</label>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="country">Country</label>
+                    <select id="country" name="country">
+                        <option value="">Select a country</option>
+                        <option value="us">United States</option>
+                        <option value="ca">Canada</option>
+                        <option value="uk">United Kingdom</option>
+                        <option value="au">Australia</option>
+                        <option value="de">Germany</option>
+                        <option value="jp">Japan</option>
+                        <option value="in">India</option>
+                        <option value="br">Brazil</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="satisfaction">Satisfaction Level</label>
+                    <input type="range" id="satisfaction" name="satisfaction" min="0" max="10" value="5">
+                    <div class="range-value">
+                        <span>Low</span>
+                        <span id="rangeValue">5</span>
+                        <span>High</span>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="feedback">Additional Feedback</label>
+                    <textarea id="feedback" name="feedback" rows="4" placeholder="Any additional comments or feedback..."></textarea>
+                </div>
+            </div>
+            
+            <!-- Form Footer -->
+            <div class="form-footer">
+                <button type="submit" class="submit-btn">
+                    <i class="fas fa-paper-plane"></i> Submit Form
+                </button>
+                <p class="hint">Fields marked with <span class="required">*</span> are required</p>
+            </div>
+        </form>
+        
+        <!-- Form Output Section -->
+        <div class="form-output">
+            <h2><i class="fas fa-code"></i> Form Data Output</h2>
+            <p>When you submit the form, the data will be displayed here:</p>
+            <pre id="output">Form data will appear here after submission...</pre>
+        </div>
+        
+        <footer>
+            <p>Created with HTML, CSS, and JavaScript | Demonstrating various form input elements</p>
+            <p>This form includes: text fields, email, password, date, number, radio buttons, checkboxes, dropdowns, range sliders, and textarea.</p>
+        </footer>
+    </div>
+
+    <script>
+        // Update range value display
+        const rangeInput = document.getElementById('satisfaction');
+        const rangeValue = document.getElementById('rangeValue');
+        
+        rangeInput.addEventListener('input', function() {
+            rangeValue.textContent = this.value;
+        });
+        
+        // Handle form submission
+        const form = document.getElementById('mainForm');
+        const output = document.getElementById('output');
+        
+        form.addEventListener('submit', function(event) {
+            event.preventDefault();
+            
+            // Collect form data
+            const formData = new FormData(form);
+            const data = {};
+            
+            // Convert FormData to object
+            for (let [key, value] of formData.entries()) {
+                // For checkboxes, we need to handle multiple values
+                if (key === 'interests') {
+                    if (!data[key]) data[key] = [];
+                    data[key].push(value);
+                } else {
+                    data[key] = value;
+                }
+            }
+            
+            // Format interests as a comma-separated string if present
+            if (data.interests && Array.isArray(data.interests)) {
+                data.interests = data.interests.join(', ');
+            } else if (!data.interests) {
+                data.interests = 'None selected';
+            }
+            
+            // Display formatted output
+            output.innerHTML = `=== FORM SUBMISSION ===
+            
+Personal Information:
+----------------------
+Full Name: ${data.fullName || 'Not provided'}
+Email: ${data.email || 'Not provided'}
+Password: ${data.password ? '********' : 'Not provided'}
+Date of Birth: ${data.birthDate || 'Not provided'}
+Age: ${data.age || 'Not provided'}
+
+Preferences:
+-------------
+Subscription Type: ${data.subscription || 'Not selected'}
+Interests: ${data.interests}
+Country: ${data.country || 'Not selected'}
+Satisfaction Level: ${data.satisfaction || '5'} out of 10
+
+Additional Feedback:
+--------------------
+${data.feedback || 'No feedback provided'}
+
+=== END OF DATA ===`;
+            
+            // Add some visual feedback
+            output.style.backgroundColor = '#e8f5e9';
+            output.style.borderLeft = '4px solid #4CAF50';
+            
+            // Reset after 5 seconds
+            setTimeout(() => {
+                output.style.backgroundColor = '#f9f9f9';
+                output.style.borderLeft = 'none';
+            }, 5000);
+        });
+        
+        // Populate form with some example data for demonstration
+        window.addEventListener('DOMContentLoaded', function() {
+            document.getElementById('fullName').value = 'Alex Johnson';
+            document.getElementById('email').value = 'alex.johnson@example.com';
+            document.getElementById('password').value = 'demo123';
+            document.getElementById('birthDate').value = '1990-05-15';
+            document.getElementById('age').value = '33';
+            document.getElementById('premium').checked = true;
+            document.getElementById('tech').checked = true;
+            document.getElementById('design').checked = true;
+            document.getElementById('business').checked = true;
+            document.getElementById('country').value = 'us';
+            document.getElementById('feedback').value = 'This is a demonstration form with various input elements. Great for learning HTML forms!';
+        });
+    </script>
+</body>
+</html>
